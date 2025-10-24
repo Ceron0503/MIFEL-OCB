@@ -304,7 +304,7 @@
       "enable": true
     },
     {
-      "item": "animation_S1F4",
+      "item": "animation_s1f4",
       "value": "",
       "url_report": "https://configlookandfeel.s3.us-east-1.amazonaws.com/Mifel/report_1.json",
       "url_insert": "https://configlookandfeel.s3.us-east-1.amazonaws.com/Mifel/insert_1.json",
@@ -313,7 +313,7 @@
       "enable": true
     },
     {
-      "item": "animation_S1F4_pro",
+      "item": "animation_s1f4_pro",
       "value": "",
       "url_report": "https://configlookandfeel.s3.us-east-1.amazonaws.com/Mifel/report_1.json",
       "url_insert": "https://configlookandfeel.s3.us-east-1.amazonaws.com/Mifel/insert_1.json",
@@ -322,4 +322,5 @@
       "enable": true
     }    
   ]
+
 }
